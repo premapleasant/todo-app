@@ -1,0 +1,12 @@
+<h3>Add Task</h3>
+
+<input [(ngModel)]="formData.title" placeholder="Title">
+<input [(ngModel)]="formData.description" placeholder="Description">
+
+<select [(ngModel)]="formData.status">
+  <option>Start</option>
+  <option>In Progress</option>
+  <option>Completed</option>
+</select>
+
+<button (click)="submit()">Save</button>

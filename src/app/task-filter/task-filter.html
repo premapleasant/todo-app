@@ -1,0 +1,14 @@
+<h3>Filters</h3>
+
+<input [(ngModel)]="search" placeholder="Search">
+
+<select [(ngModel)]="status">
+  <option value="">All</option>
+  <option>Start</option>
+  <option>In Progress</option>
+  <option>Completed</option>
+</select>
+
+<input type="date" [(ngModel)]="date">
+
+<button (click)="applyFilters()">Apply</button>

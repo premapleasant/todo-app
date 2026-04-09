@@ -1,0 +1,54 @@
+{
+  "tasks": [
+    {
+      "id": "c9VCpsWoqb8",
+      "title": "html",
+      "description": "advanced",
+      "updatedTime": "4/9/2026, 11:18:24 AM",
+      "status": "In Progress"
+    },
+    {
+      "id": "2h3qK4ds45k",
+      "title": "css",
+      "description": "basics",
+      "updatedTime": "4/9/2026, 10:50:26 AM",
+      "status": "Start"
+    },
+    {
+      "id": "DZXqNlL1nvY",
+      "title": "bn",
+      "description": "bjhn",
+      "updatedTime": "4/9/2026, 11:39:11 AM",
+      "status": "Start"
+    },
+    {
+      "id": "JUrVgRfRYYw",
+      "title": "kmdf",
+      "description": "dfs",
+      "updatedTime": "4/9/2026, 11:56:40 AM",
+      "status": "Start"
+    },
+    {
+      "id": "6jSUjIdIEvk",
+      "title": "dsfd",
+      "description": "fsd",
+      "updatedTime": "4/9/2026, 11:59:58 AM",
+      "status": "Start"
+    },
+    {
+      "id": "6rMgF8mwaiE",
+      "title": "fvdbv",
+      "description": "fdv",
+      "updatedTime": "4/9/2026, 12:22:42 PM",
+      "status": "Start"
+    },
+    {
+      "id": "2rf9AVAhX0M",
+      "title": "dfs",
+      "description": "rfreg",
+      "updatedTime": "4/9/2026, 12:28:23 PM",
+      "status": "In Progress"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
